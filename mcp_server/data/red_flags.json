@@ -1,0 +1,12 @@
+{
+  "douleur thoracique": "Douleur thoracique : suspicion cardiaque, urgence possible.",
+  "essoufflement": "Difficulté respiratoire sévère : surveiller la saturation.",
+  "dyspnée": "Dyspnée : détresse respiratoire potentielle.",
+  "perte de connaissance": "Syncope / perte de connaissance : avis urgent requis.",
+  "confusion": "Confusion / troubles neurologiques : signe d'alerte.",
+  "raideur de nuque": "Raideur de nuque + fièvre : suspicion méningée.",
+  "saignement": "Saignement abondant : évaluation urgente.",
+  "paralysie": "Déficit moteur : suspicion d'AVC, urgence absolue.",
+  "fièvre élevée": "Fièvre élevée persistante : surveillance rapprochée.",
+  "douleur abdominale intense": "Douleur abdominale intense : abdomen chirurgical possible."
+}

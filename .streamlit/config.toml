@@ -1,0 +1,6 @@
+[client]
+# Masque le bouton "Deploy" et les options développeur
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
